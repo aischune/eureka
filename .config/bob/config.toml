@@ -1,0 +1,2 @@
+installation_location = "/home/silvia/.local/bin"
+add_neovim_binary_to_path = false

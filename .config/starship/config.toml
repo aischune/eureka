@@ -1,0 +1,17 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+scan_timeout = 20
+command_timeout = 500
+
+format = "$python$directory$character"
+
+add_newline = true
+follow_symlinks = false
+
+[directory]
+truncation_length = 1
+read_only = ""
+
+[python]
+format = '[(\($virtualenv\) )]($style)'
+style = "blue italic"
